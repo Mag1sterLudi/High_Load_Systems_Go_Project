@@ -1,0 +1,6 @@
+.report-tools
+.service-tools
+results
+*.docx
+*.zip
+service
